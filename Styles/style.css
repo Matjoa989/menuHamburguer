@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: lightgray;
+}
+
+.cabecalho{
+    background-color: gray;
+}
+
+.cabecalho__titulo{
+    text-align: center;
+    padding: 20px;
+}
+
+#burguer{
+    background-color: rgb(48, 48, 48);
+    color: #fff;
+    display: block;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#burguer:hover{
+    background-color: #fff;
+    color: #000;
+}
+
+.cabecalho_menu{
+    display: none;
+}
+
+.cabecalho_menu__lista{
+    /* tira o marcador da lista */
+    list-style-type: none;
+}
+
+.cabecalho_menu__lista_link{
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    background-color: rgba(100, 96, 96, 0.725);
+    padding: 10px;
+    text-align: center;
+    border-top: 2px solid gray;
+}
+
+.cabecalho_menu__lista_link:hover{
+    background-color: rgb(182, 177, 177);
+}
+
+.conteudo{
+    width: 90vw;
+    background-color: aliceblue;
+    margin: auto;
+    margin-top: 15px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.conteudo_artigo__titulo{
+    padding-bottom: 20px;
+}
+
+.conteudo_artigo__texto{
+    text-align: justify;
+    text-indent: 20px;
+    padding-bottom: 20px;
+}
+
